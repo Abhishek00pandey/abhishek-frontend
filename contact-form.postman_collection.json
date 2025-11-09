@@ -1,0 +1,27 @@
+{
+  "info": {
+    "name": "EZ Labs Contact Form",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST Contact",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Test User\",\n  \"email\": \"test@gmail.com\",\n  \"phone\": \"9999999999\",\n  \"message\": \"Hello\"\n}"
+        },
+        "url": {
+          "raw": "https://vernanbackend.ezlab.in/api/contact-us/",
+          "protocol": "https",
+          "host": ["vernanbackend", "ezlab", "in"],
+          "path": ["api", "contact-us", ""]
+        }
+      }
+    }
+  ]
+}
